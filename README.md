@@ -4,7 +4,7 @@
 인쇄·재단에 바로 쓰는 **300dpi 벡터 칼선(SVG)** 까지 만들어 주는 **무료 웹툴**입니다.
 파일 하나(HTML)로 동작하고, 이미지는 모두 브라우저 안에서만 처리되어 어디로도 전송되지 않습니다.
 
-👉 **바로 쓰기: https://nal-365.github.io/Sticker-extractor/**
+👉 **바로 쓰기: https://nal-365.github.io/Room9rock-Sticker-Extractor/**
 
 ## 이런 걸 해 줍니다
 
